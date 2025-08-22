@@ -1,0 +1,18 @@
+<!-- PhotonTest.csproj -->
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="Photon.Realtime">
+      <HintPath>PhotonRealtime.dll</HintPath>
+    </Reference>
+    <Reference Include="PhotonClient">
+      <HintPath>PhotonClient.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
